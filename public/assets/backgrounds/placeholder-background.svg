@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder background</title>
+  <desc id="desc">Temporary neutral background placeholder</desc>
+  <rect width="1600" height="900" fill="#f7f9fb"/>
+  <path d="M0 720C300 610 520 820 820 700s520-230 780-120V900H0z" fill="#fff"/>
+  <circle cx="1260" cy="240" r="180" fill="#ff5100" fill-opacity="0.08"/>
+  <circle cx="1260" cy="240" r="110" fill="#ff5100" fill-opacity="0.06"/>
+</svg>
